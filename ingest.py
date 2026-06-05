@@ -34,8 +34,8 @@ def build_vector_db():
     
     print("Loading embedding model (all-MiniLM-L6-v2)...")
     embeddings = HuggingFaceEmbeddings(
-        model_name="all-MiniLM-L6-v2",
-        model_kwargs={'device': 'mps'} 
+    model_name="paraphrase-multilingual-MiniLM-L12-v2", # MÔ HÌNH CHUYÊN TIẾNG VIỆT
+    model_kwargs={'device': 'mps'} # Hoặc 'cpu' tùy máy bạn
     )
     
     if os.path.exists("./chroma_db"):
